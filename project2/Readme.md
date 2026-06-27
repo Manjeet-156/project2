@@ -1,3 +1,8 @@
-# New project
+# Project2
 
-This project was good.Hii me hu sher
+This is my second Git and GitHub practice project.
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
